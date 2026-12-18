@@ -23,7 +23,7 @@ export const SURVEY_GROUPS = [
     key: "perfil", title: "Perfil inmobiliario", short: "PI", emoji: "🏠",
     fields: [
       { key: "proyectoInteres", id: "GKbXkflRXnAqW9LIkQCS", label: "Proyecto de interés", type: "select",
-        options: ["Oasis Ananta", "Aldea Ananta", "Mangata Golf & Living", "Wayak Club", "Ananta Baja Living", "Casa El Cielo", "Listing", "Sin definir"] },
+        options: ["Oasis Ananta", "Aldea Ananta", "Mangata Golf & Living", "Wayak", "Ananta Baja Living", "Haus 1846", "Casa El Cielo", "Listing", "Sin definir"] },
       { key: "tipoPropiedad", id: "R4XkVRs6tU3ZiV88PIrs", label: "Tipo de propiedad", type: "select",
         options: ["Departamento", "Villa", "Casa", "Lote residencial", "Penthouse", "Sin definir"] },
       { key: "presupuesto", id: "XPJiJOI5nVLNXzEXlrDp", label: "💸 Presupuesto estimado", type: "text" },
